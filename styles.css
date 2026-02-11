@@ -1,0 +1,16 @@
+html {
+    background-color:beige;
+    font-family: "Arimo", sans-serif;  
+}
+.hot{
+    color: crimson;
+    font-weight: bold;
+}
+.site-id{
+    font-size: 120px;
+    line-height: .7;
+    font-family: "Playwrite NZ Basic", cursive;
+}
+.callout{
+    text-align: center;
+}
